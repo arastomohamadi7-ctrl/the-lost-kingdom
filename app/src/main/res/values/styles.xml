@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Game" parent="android:Theme.NoTitleBar.Fullscreen">
+        <item name="android:windowBackground">#05070b</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:navigationBarColor">#05070b</item>
+        <item name="android:statusBarColor">#05070b</item>
+    </style>
+</resources>
